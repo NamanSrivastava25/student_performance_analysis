@@ -12,3 +12,10 @@ Automated workflow using **Excel** and **Python (Pandas, OpenPyXL, Matplotlib)**
 ```bash
 pip install pandas openpyxl matplotlib
 python make_report.py
+
+## Sample Output
+- **Topper:** Ananya Mishra (91.7%)
+- **Pass/Fail:** 7 Pass / 1 Fail
+
+![Subject Average Chart](subject_avg.png)
+
